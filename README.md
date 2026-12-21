@@ -2,7 +2,7 @@
 
 Projeto de portfólio de análise de dados: segmentar clientes de uma loja online e prever quem tende a parar de comprar, com avaliação honesta do modelo.
 
-**Relatório (abre direto no navegador):** _link do GitHub Pages, a ser preenchido após a publicação_
+**Relatório (abre direto no navegador):** https://phfbr.github.io/churn-segmentacao-clientes/
 
 > **Dados 100% fictícios.** A loja "Grão Fino" (cafés especiais) e todos os seus clientes e pedidos foram simulados por `gerar_base.py`, com semente fixa. O projeto demonstra **método**; não prova resultado de negócio nem promete retenção.
 
